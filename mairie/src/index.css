@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Garantir que le body prend toute la hauteur disponible */
+body, html {
+    /* height: 100%; */
+    /* width: 100%; */
+    margin: 0;
+  }
+  
+  /* Si le contenu dépasse, autoriser le défilement */
+  /* .flex-grow {
+    overflow-y: scroll; Ajoute du défilement si le contenu dépasse
+  }
+   */
